@@ -14,7 +14,7 @@ font-size: 17px;
 }
 
 p {
-font-size:23px ;    
+font-size:30px ;    
 }
 
 h5 {
@@ -25,5 +25,9 @@ font-size: 30px;
 img {
 width: 150px; 
 display: inline-block;   
+}
+
+li {
+ font-size:25px
 }
 
